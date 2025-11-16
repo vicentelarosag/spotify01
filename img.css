@@ -1,0 +1,330 @@
+body {
+  margin: 0;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 20%;
+  background-color: #000000;
+}
+
+.nav-links {
+  flex-direction: nowrap;
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+  align-items: center;
+  padding: 20px;
+  font-family: "Arial", sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+}
+
+.nav-links li:hover {
+  color: #1db954;
+  cursor: pointer;
+}
+
+.discos {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.main {
+  background-image: url("imagenes/fondo.png"),
+    linear-gradient(0deg, #121212 95%, #ffd2d7 100%);
+  background-position: top right;
+  background-repeat: no-repeat;
+}
+
+.entrance {
+  max-width: 560px;
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 20%;
+  font-size: 50px;
+  padding-top: 56px;
+  margin-top: 0px;
+}
+
+.payment-message {
+  max-width: 560px;
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 20%;
+}
+
+.button1 {
+  background-color: #ffd2d7;
+  color: #000000;
+  border: #ffffff 1px solid;
+  padding: 10px 20px;
+  border-radius: 100px;
+  font-weight: bold;
+}
+
+.button2 {
+  background-color: #000000;
+  color: #ffffff;
+  border: #ffffff 1px solid;
+  padding: 10px 20px;
+  border-radius: 100px;
+  font-weight: bold;
+}
+
+.button-box {
+  display: flex;
+  gap: 30px;
+  padding-left: 20%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.condiciones {
+  max-width: 560px;
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 20%;
+  font-size: 0.75rem;
+}
+
+.titulo {
+  display: flex;
+  justify-content: center;
+  font-size: 50px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.plans-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.asequible {
+  display: flex;
+  justify-content: center;
+  font-size: 20px;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.plan {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  width: 280px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.pasate-premium {
+  max-width: 560px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.premium-box {
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  border-collapse: collapse;
+}
+th,
+td {
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 15px;
+  text-align: center;
+}
+.table-box {
+  display: flex;
+  justify-content: center;
+}
+
+.ckeck {
+  width: 40px;
+  height: 40px;
+}
+
+.mb-white {
+  border-bottom: 1px solid #ffffff;
+}
+
+.elige-plan {
+  display: flex;
+  justify-content: center;
+  font-size: 20px;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.elige {
+  max-width: 600px;
+  text-align: center;
+  padding: 20px;
+}
+
+.formas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.pago-tarjeta {
+  width: 50%;
+  height: 50%;
+}
+
+.planes-premium {
+  display: flex;
+  justify-content: center;
+}
+
+.plan:hover {
+  transform: translateY(-5px);
+}
+
+.plan h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #1db954;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.price span {
+  display: block;
+  font-weight: normal;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+}
+
+button {
+  background: #1db954;
+  color: white;
+  border: none;
+  padding: 0.7rem 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+button:hover {
+  background: #17a44c;
+}
+
+.note {
+  font-size: 0.85rem;
+  color: #666;
+}
+.individual {
+  background-color: rgb(36, 36, 36);
+  font-size: 2rem;
+}
+
+
+
+h1 {
+  font-size: 1.2rem;
+  text-align: left; 
+  border-radius: 12px;
+  padding: 0.5rem;
+  margin-bottom: -0.5rem;
+  margin-top: -0.5rem;
+  margin-left: -1rem;
+  display: block; 
+  background-color: #f5a3c7
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+ul li {
+  margin: 0.5rem 0;
+}
+
+button {
+  background-color: #f5a3c7;
+  color: #000;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #ffb6d5;
+}
+
+.note {
+  font-size: 0.8rem;
+  margin-top: 1rem;
+  color: #ccc;
+}
+
+.estudiantes {
+  background-color: rgb(36, 36, 36);
+}
+.duo {
+  background-color: rgb(36, 36, 36);
+}
+.familiar {
+  background-color: rgb(36, 36, 36);
+}
